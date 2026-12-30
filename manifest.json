@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-29T04:23:11.665Z",
+  "generated": "2026-12-30T02:56:47.159Z",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "reports": [
+        "ai-cli",
+        "ai-cli-en",
+        "ai-agents",
+        "ai-agents-en",
+        "ai-infra",
+        "ai-infra-en",
+        "ai-trending",
+        "ai-trending-en"
+      ]
+    },
     {
       "date": "2026-12-29",
       "reports": [
